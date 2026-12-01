@@ -119,7 +119,7 @@ process model and state machine (`ossim/model/process.py`), the simulation contr
 dashboard server API (`ossim/ui/__main__.py`), the Milestone 2 dashboard (`ossim/ui/prototype/index.html`), the process
 tests, `inputs/processes.csv`, `inputs/starvation.csv`, `docs/tie_breakers.md`, this README section and the Milestone 2
 progress report. 
-Student modification: The team generated the first draft of the process manager, controller, tests, dashboard and docs in one session. The team reviewed the output, ran pytest and ruff locally on Python 3.12, and tested the dashboard in a browser. Rasheed removed an outdated test file (test_process_manager.py) that conflicted with the new manager. Christian fixed whitespace lint in scheduler.py, wired the changes into branches and pull requests, and filled in this entry.. Verification: pytest and ruff run ; baseline values compared with `expected_results/process_baseline.json`; re-derived the hand-worked cases in `test_process_scenarios.py` independently and found no differences. Affected files/sections: those
+Student modification: the team generated the first draft of the process manager, controller, tests, dashboard and docs in one session. The team reviewed the output, ran pytest and ruff locally on Python 3.12, and tested the dashboard in a browser. Rasheed removed an outdated test file (test_process_manager.py) that conflicted with the new manager. Christian fixed whitespace lint in scheduler.py, wired the changes into branches and pull requests, and filled in this entry. Verification: pytest and ruff were run; baseline values compared with `expected_results/process_baseline.json`; re-derived the hand-worked cases in `test_process_scenarios.py` independently and found no differences. Affected files/sections: those
 listed under Use.
 
 
@@ -135,3 +135,10 @@ browser, and wired the changes into the feature branch and pull request. Coperni
 were not changed by the AI. Verification: pytest (240 tests pass) and ruff run locally; the FIFO/LRU, file-system and integration tests use
 hand-worked expected values (listed in the test files), and the engine output was compared with them and with `expected_results/*.json`;
 dashboard flows (run, step, reset, compare, exports) checked in a browser. Affected files/sections: those listed under Use.
+
+**Sourced Tools — GenAI Entry (documentation cleanup).** Tool/model: Claude (Anthropic), Claude Opus 5.5, in the Claude desktop app.
+Access date: December 1, 2026. Instructor-authorized purpose: [fill in the authorization that applies; spec 12.1 lists improving the grammar of
+student-written documentation without changing its technical meaning]. Use: fixed typos, grammar and punctuation in
+`docs/process_manager_report.md`, the root `README.md` architecture list and the Milestone 2 Sourced Tools entry above. No code,
+tests, inputs or technical claims were changed. Student modification: [what the reviewer kept, changed or rejected]. Verification:
+line-by-line review of the pull request diff; pytest re-run. Affected files/sections: those listed under Use.
